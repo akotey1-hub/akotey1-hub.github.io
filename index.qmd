@@ -1,11 +1,56 @@
 ---
-title: "akotey1-hub.github.io"
+title: "Mohamed Akoteye Takane"
+image: media/headshot_new.jpg
+toc: false
+about:
+  template: jolla
+  image-shape: round
+  image-width: 18em
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/mohamed-akoteye-takane-2976b12b3
+      target: _blank
+    - icon: github
+      text: GitHub
+      href: https://github.com/akotey1-hub
+      target: _blank
+    - icon: envelope
+      text: Email
+      href: mailto:akotey1@stolaf.edu
 ---
 
-This is a Quarto website.
+## Welcome to my portfolio!
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I am a student at St. Olaf College majoring in Quantitative Economics and Data Science & Statistics, with an interest in data analytics, artificial intelligence, finance, and consulting. Also particularly interested in using data to understand complex economic and social issues and develop practical solutions to real-world problems.
+I hope to showcase through this website, my academic and independent projects, including text analysis, data visualization, statistical modeling, and data acquisition.
 
-```{r}
-1 + 1
-```
+## Featured Projects
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .project-card}
+
+[![](media/infinity-war.jpg)](text-analysis.qmd)
+
+### [Avengers: Infinity War — Text Analysis](text-analysis.qmd)
+
+Exploring character dialogue, sentiment, and language patterns using natural language processing.
+
+**Skills:** R, Tidytext, NLP, Data Visualization
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .project-card}
+
+[![](media/income-map.png)](choropleth-maps.qmd)
+
+### [Mapping Economic Inequality](choropleth-maps.qmd)
+
+Exploring geographic disparities in household income and poverty across the United States.
+
+**Skills:** R, ggplot2, Leaflet, Geospatial Analysis
+
+:::
+
+:::

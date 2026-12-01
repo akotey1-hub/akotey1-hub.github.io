@@ -1,9 +1,121 @@
 ---
-title: "About"
+title: "About Me"
+---
+---
+title: "Beyond the Data"
+page-layout: full
+toc: false
 ---
 
-About this site
+::: {.about-tagline}
+Curiosity. Analytical Thinking. Global Perspective.
+:::
 
-```{r}
-1 + 1
-```
+## My Story
+
+Originally from Niger, my academic journey has taken me from West Africa to Norway and eventually to the United States. Living and studying across different countries has shaped my perspective, strengthened my adaptability, and encouraged me to approach problems from multiple angles.
+
+I am currently pursuing Quantitative Economics and Data Science & Statistics at St. Olaf College. I am particularly interested in how data, economics, and technology can be combined to address complex real-world challenges and support better decision-making.
+
+## Education
+
+::: {.education-card}
+
+### St. Olaf College
+
+**Bachelor of Arts — Quantitative Economics and Data Science & Statistics**
+
+Northfield, Minnesota, United States | Expected 2028
+
+Relevant coursework: Statistics, Machine Learning, Data Science, Linear Algebra, Computer Science, and Economics.
+
+:::
+
+::: {.education-card}
+
+### UWC Red Cross Nordic
+
+**International Baccalaureate**
+
+Flekke, Norway
+
+An international educational experience centered on intercultural understanding, collaboration, and global engagement.
+
+:::
+
+## Professional Experience
+
+My professional experience spans data analytics, AI consulting, academic research, and information technology. Through these experiences, I have developed an interest in transforming complex information into actionable insights and applying analytical methods to practical business and research challenges.
+
+## Areas of Interest
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .interest-card}
+
+### Economics & Finance
+
+Economic modeling, financial markets, investment analysis, and development economics.
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .interest-card}
+
+### Artificial Intelligence
+
+Machine learning, natural language processing, and AI-driven business solutions.
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .interest-card}
+
+### Data Science
+
+Statistical modeling, data visualization, exploratory analysis, and predictive analytics.
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .interest-card}
+
+### Strategy & Consulting
+
+Business strategy, analytical problem-solving, and data-driven decision-making.
+
+:::
+
+:::
+
+## Technical Toolkit
+
+::: {.skill-container}
+
+[ R ]{.skill-tag}
+[ Python ]{.skill-tag}
+[ SQL ]{.skill-tag}
+[ Power BI ]{.skill-tag}
+[ Excel ]{.skill-tag}
+[ Git & GitHub ]{.skill-tag}
+[ Tidyverse ]{.skill-tag}
+[ Machine Learning ]{.skill-tag}
+[ Data Visualization ]{.skill-tag}
+[ Statistical Modeling ]{.skill-tag}
+[ Web Scraping ]{.skill-tag}
+[ Quarto ]{.skill-tag}
+
+:::
+
+## Looking Ahead
+
+I aspire to build a career at the intersection of economics, technology, and business strategy. My goal is to leverage quantitative analysis and emerging technologies to solve meaningful problems, contribute to innovative projects, and create measurable impact.
+
+::: {.connect-section}
+
+## Let's Connect
+
+I am always interested in connecting with individuals who share an interest in data, economics, technology, and innovation.
+
+[LinkedIn](https://www.linkedin.com/in/mohamed-akoteye-takane-2976b12b3) |
+[GitHub](https://github.com/akotey1-hub) |
+[Email](mailto:akotey1@stolaf.edu)
+
+:::
